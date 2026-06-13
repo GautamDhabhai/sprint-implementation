@@ -1,0 +1,14 @@
+{
+    "firstName": "Gautam",
+    "lastName": "Dhabhai",
+    "address": "H.no, 2351, Sanaganer",
+    "city": "Jaipur",
+    "state": "Rajsthan",
+    "zipcode": "302029",
+    "phone": "7568944777",
+    "ssn": "123456789",
+    "username": "gautam123",
+    "password": "pass123",
+    "confirmPassword": "pass123"
+    
+}

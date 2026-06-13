@@ -1,0 +1,21 @@
+{
+  "name": "parabank",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:auth": "npx playwright test userAuth.spec.ts",
+    "test": "npx playwright test --grep-invert \"@auth\"",
+    "allure:generate": "npx allure generate allure-results --clean -o allure-report",
+    "allure:open": "npx allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2",
+    "allure-commandline": "^2.42.1",
+    "allure-playwright": "^3.10.0"
+  }
+}
