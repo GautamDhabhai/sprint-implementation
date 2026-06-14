@@ -60,6 +60,6 @@ test.fixme("transfer more than available balance from one account to another @ui
     await homepage.goToServicesLinks('Transfer Funds');
     const transfer = new Transfer(userLoggedInPage);
     await transfer.transferAmount('99999', String(newAccountId));
-    await expect(transfer.transferSuccessMsg).toBeVisible();
+    await expect(transfer.transferSuccessMsg).not.toBeVisible();
     
 })

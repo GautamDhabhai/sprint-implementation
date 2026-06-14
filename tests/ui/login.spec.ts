@@ -1,4 +1,5 @@
 import test from '../../fixtures/accountCreation.fixture.ts';
+import { expect } from '@playwright/test';
 import Login from '../../pages/indexLogin.page.ts'
 import validUserData from '../../test-data/validUserData.json'
 import invalidLoginData from '../../test-data/invalidLoginData.json'
@@ -21,4 +22,5 @@ test("LOGIN WITH INVALID CREDENTIALS @ui", async ({page}) => {
      await page.goto('/');
         const login = new Login(page);
         await login.login(invalidLoginData);
+        await expect(login.loginErrorMsg).toBeVisible();
 });
